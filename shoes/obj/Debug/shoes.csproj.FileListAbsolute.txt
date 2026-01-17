@@ -1,0 +1,90 @@
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\shoes.exe.config
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\shoes.exe
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\shoes.pdb
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\EntityFramework.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\EntityFramework.xml
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.csproj.AssemblyReference.cache
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.AppControls.ProductUserControl.resources
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.AppForms.LoginForm.resources
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.AppForms.ParentForm.resources
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.AppForms.ProductForm.resources
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.Properties.Resources.resources
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.csproj.GenerateResource.cache
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.csproj.CoreCompileInputs.cache
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.csproj.Up2Date
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.exe
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.pdb
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\MSTest.TestFramework.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\MSTest.TestFramework.Extensions.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\MSTest.TestFramework.xml
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\MSTest.TestFramework.Extensions.xml
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\ru\EntityFramework.SqlServer.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\cs\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\de\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\es\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\fr\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\it\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\ja\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\ko\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\pl\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\pt-BR\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\ru\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\tr\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\zh-Hans\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\bin\Debug\zh-Hant\MSTest.TestFramework.resources.dll
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.AppForms.OrderForm.resources
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.AppControls.OrderUserControl.resources
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.AppForms.CreateUpdateProductForm.resources
+C:\Users\grablevskiy\Documents\shoes\shoes\shoes\obj\Debug\shoes.AppForms.CreateUpdateOrderForm.resources
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.csproj.AssemblyReference.cache
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.AppControls.OrderUserControl.resources
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.AppControls.ProductUserControl.resources
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.AppForms.CreateUpdateOrderForm.resources
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.AppForms.CreateUpdateProductForm.resources
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.AppForms.LoginForm.resources
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.AppForms.OrderForm.resources
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.AppForms.ParentForm.resources
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.AppForms.ProductForm.resources
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.csproj.GenerateResource.cache
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.exe
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.pdb
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\shoes.exe.config
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\shoes.exe
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\shoes.pdb
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\EntityFramework.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\EntityFramework.SqlServer.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\MSTest.TestFramework.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\MSTest.TestFramework.Extensions.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\System.Threading.Tasks.Extensions.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\EntityFramework.xml
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\EntityFramework.SqlServer.xml
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\MSTest.TestFramework.xml
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\MSTest.TestFramework.Extensions.xml
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\System.Threading.Tasks.Extensions.xml
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\ru\EntityFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\ru\EntityFramework.SqlServer.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\cs\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\de\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\es\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\fr\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\it\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\ja\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\ko\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\pl\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\pt-BR\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\ru\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\tr\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\zh-Hans\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\bin\Debug\zh-Hant\MSTest.TestFramework.resources.dll
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.Properties.Resources.resources
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.csproj.CoreCompileInputs.cache
+Y:\!Папка для обмена\Граблевский М.В\20250320\razr_prog_moduley\guideline\shoes\shoes\shoes\obj\Debug\shoes.csproj.Up2Date
